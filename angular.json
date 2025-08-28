@@ -30,9 +30,18 @@
               "src/assets"
             ],
             "styles": [
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
+               "node_modules/bootstrap-rtl/dist/css/bootstrap-rtl.min.css",
+               "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
+               "node_modules/aos/dist/aos.css",
               "src/styles.scss"
             ],
-            "scripts": [],
+            "scripts": [
+                "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
+                "node_modules/aos/dist/aos.js"
+
+              
+            ],
             "server": "src/main.server.ts",
             "prerender": true,
             "ssr": {
@@ -102,5 +111,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "e75bb990-72eb-4e57-bc91-e9f8b1615882"
   }
 }
